@@ -1,0 +1,15 @@
+# Private keys, credentials, course kits, raw evidence and binaries
+*.pem
+*.key
+*.p12
+*.pfx
+*.bin
+*.elf
+*.zip
+*.tar*
+.env*
+private/
+work/
+raw-logs/
+course-materials/
+__pycache__/
